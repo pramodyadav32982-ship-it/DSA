@@ -21,11 +21,13 @@
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [1971-find-if-path-exists-in-graph](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Graph Theory
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1584-min-cost-to-connect-all-points) |
+| [1971-find-if-path-exists-in-graph](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Minimum Spanning Tree
 |  |
 | ------- |
@@ -50,10 +52,12 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1971-find-if-path-exists-in-graph](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1971-find-if-path-exists-in-graph](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
