@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0997-find-the-town-judge) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 ## Union-Find
 |  |
@@ -26,6 +27,7 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
+| [0997-find-the-town-judge](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0997-find-the-town-judge) |
 | [1584-min-cost-to-connect-all-points](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1584-min-cost-to-connect-all-points) |
 | [1971-find-if-path-exists-in-graph](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Minimum Spanning Tree
@@ -66,4 +68,8 @@
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0787-cheapest-flights-within-k-stops) |
+## Hash Table
+|  |
+| ------- |
+| [0997-find-the-town-judge](https://github.com/pramodyadav32982-ship-it/DSA/tree/master/0997-find-the-town-judge) |
 <!---LeetCode Topics End-->
